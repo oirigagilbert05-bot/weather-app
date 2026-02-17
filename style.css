@@ -1,0 +1,88 @@
+body {
+    font-family: Arial;
+    background-image: url(back.png);
+    text-align: center;
+    padding-top: 100px;
+    body {
+    font-family: Arial;
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    text-align: center;
+    padding-top: 100px;
+    transition: background 0.8s ease;
+}
+
+    
+
+}
+
+
+.container {
+    width: 350px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+
+    /* 🔥 GLASS EFFECT */
+    background:yellowgreen;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+    color: blueviolet;
+}
+
+input {
+    padding: 10px;
+    width: 70%;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background:blueviolet;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+#weatherResult img {
+    width: 80px;
+}
+
+
+input {
+    padding: 8px;
+    width: 70%;
+}
+
+button {
+    background-color: red;
+    padding: 8px;
+    cursor: pointer;
+}
+#dateTime {
+    margin-bottom: 15px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+#greeting {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+.chart-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}

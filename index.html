@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <h1>Weather App</h1>
+        <div id="greeting"></div>
+
+        <div id="dateTime"></div>
+        <input type="text" id="cityInput" placeholder="Enter city">
+        <button onclick="getWeather(); getForest();">Search</button>
+
+       
+        <div id="weatherResult"></div>
+        <canvas id="tempChart"></canvas>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
